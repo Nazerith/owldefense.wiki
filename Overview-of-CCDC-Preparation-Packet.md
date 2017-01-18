@@ -60,8 +60,9 @@ and UNIX/Linux systems: o HTTP/HTTPS
 * SSH (both password and public key authentication) o FTP
 * RDP
 * Telnet
-* SSL o DNS
-* Certi cates
+* SSL 
+* DNS
+* Certificates
 * Work with Active Directory and apply system administration best practices:
 * Create user accounts/groups
 * Set group policies to enforce security (e.g., restricted groups, user rights
