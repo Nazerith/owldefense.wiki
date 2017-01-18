@@ -5,7 +5,7 @@
 **Nagios EXT** – Ubuntu 12. Nagios is a powerful monitoring system that enables organizations to identify and resolve IT infrastructure problems before they affect critical business processes.
  
 **BBB** – Ubuntu 14: BigBlueButton is an open source web conferencing system for on-line learning.
-
+
 **PBX** – CentOS: FreePBX is a web-based open source GUI (graphical user interface) that controls and manages Asterisk (PBX), an open source communication server.
 
 **Cyclos** – Ubuntu 14: Mobile and online payment software. For banks, micro finance institutions, barters and complementary currency systems.
